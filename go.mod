@@ -3,7 +3,7 @@ module github.com/dot96gal/go-sqlc-mysql-sample
 go 1.25.11
 
 require (
-	github.com/go-sql-driver/mysql v1.10.0
+	github.com/go-sql-driver/mysql v1.10.2
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/google/uuid v1.6.0
 	github.com/ory/dockertest/v3 v3.12.0
